@@ -1,0 +1,210 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+}
+body{
+    background-color: rgb(206, 206, 206);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFE600;
+}
+.logo img{
+    width: 200px;
+}
+.g1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.geral{
+    width: 80vw;
+    height: 100vh;
+    
+    display: flex;
+    flex-wrap: wrap;
+}
+.cima{
+    width: 100%;
+    height: 40%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p1{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p1 img{
+    width: 150px;
+    margin: 60px;
+}
+.p2{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p2 img{
+    width: 150px;
+    margin: 30px;
+}
+.p3{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p3 img{
+    width: 150px;
+    margin: 30px;
+}
+.p4{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p4 img{
+    width: 150px;
+    margin: 40px;
+}
+.p5{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p5 img{
+    width: 150px;
+    margin: 60px;
+}
+.p6{
+    width: 15%;
+    height: 90%;
+    
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: grab;
+}
+.p6 img{
+    width: 150px;
+    margin: 60px;
+}
+.baixo{
+    width: 100%;
+    height: 60%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.b1{
+    width: 25%;
+    height: 90%;
+    
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    cursor: grab;
+}
+.b1 img{
+    width: 100%;
+    height: 100%;
+}
+.b2{
+    width: 60%;
+    height: 90%;
+    
+    margin: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+}
+.b2 img{
+    width: 100%;
+    height: 100%;
+}
+.pb1{
+    width: 25%;
+    height: 100%;
+    
+    background-color: white;
+}
+.pb1 img{
+    width: 100%;
+    height: 100%;
+}
+.pb2{
+    width: 25%;
+    height: 100%;
+    
+    background-color: white;
+}
+.pb2 img{
+    width: 100%;
+    height: 100%;
+}
+.pb3{
+    width: 25%;
+    height: 100%;
+    
+    background-color: white;
+}
+.pb3 img{
+    width: 100%;
+    height: 100%;
+}
+.pb4{
+    width: 25%;
+    height: 100%;
+    
+    background-color: white;
+}
+.pb4 img{
+    width: 100%;
+    height: 100%;
+}
